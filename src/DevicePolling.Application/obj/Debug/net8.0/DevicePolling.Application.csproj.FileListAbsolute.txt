@@ -13,3 +13,4 @@
 /Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Application/obj/Debug/net8.0/refint/DevicePolling.Application.dll
 /Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Application/obj/Debug/net8.0/DevicePolling.Application.pdb
 /Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Application/obj/Debug/net8.0/ref/DevicePolling.Application.dll
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Application/obj/Debug/net8.0/DevicePolling.Application.sourcelink.json

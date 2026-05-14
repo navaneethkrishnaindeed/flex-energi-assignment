@@ -113,3 +113,4 @@
 /Users/unnisins/Desktop/Mycode/personal/2026/assignment/tests/DevicePolling.Tests/bin/Debug/net8.0/DevicePolling.Domain.pdb
 /Users/unnisins/Desktop/Mycode/personal/2026/assignment/tests/DevicePolling.Tests/bin/Debug/net8.0/DevicePolling.Application.pdb
 /Users/unnisins/Desktop/Mycode/personal/2026/assignment/tests/DevicePolling.Tests/bin/Debug/net8.0/DevicePolling.Infrastructure.pdb
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/tests/DevicePolling.Tests/obj/Debug/net8.0/DevicePolling.Tests.sourcelink.json

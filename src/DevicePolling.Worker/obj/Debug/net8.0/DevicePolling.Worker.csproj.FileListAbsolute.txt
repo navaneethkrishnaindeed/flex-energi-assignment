@@ -56,3 +56,4 @@
 /Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Worker/bin/Debug/net8.0/DevicePolling.Application.pdb
 /Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Worker/bin/Debug/net8.0/DevicePolling.Infrastructure.pdb
 /Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Worker/bin/Debug/net8.0/DevicePolling.Domain.pdb
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Worker/obj/Debug/net8.0/DevicePolling.Worker.sourcelink.json

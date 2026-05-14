@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DevicePolling.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+94e3c8c35ad6206c5509e6c11cf5bcb312e84a62")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4362105cbee98dc4dd4f303cf3c8cfdf8708fdef")]
 [assembly: System.Reflection.AssemblyProductAttribute("DevicePolling.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DevicePolling.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
