@@ -1,0 +1,156 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Application/DevicePolling.Application.csproj": {}
+  },
+  "projects": {
+    "/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Application/DevicePolling.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Application/DevicePolling.Application.csproj",
+        "projectName": "DevicePolling.Application",
+        "projectPath": "/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Application/DevicePolling.Application.csproj",
+        "packagesPath": "/Users/unnisins/.nuget/packages/",
+        "outputPath": "/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/unnisins/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/DevicePolling.Domain.csproj": {
+                "projectPath": "/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/DevicePolling.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.26, 8.0.26]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.26, 8.0.26]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/unnisins/.dotnet/sdk/9.0.313/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/DevicePolling.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/DevicePolling.Domain.csproj",
+        "projectName": "DevicePolling.Domain",
+        "projectPath": "/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/DevicePolling.Domain.csproj",
+        "packagesPath": "/Users/unnisins/.nuget/packages/",
+        "outputPath": "/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/unnisins/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.26, 8.0.26]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.26, 8.0.26]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/unnisins/.dotnet/sdk/9.0.313/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

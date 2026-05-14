@@ -1,0 +1,11 @@
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/bin/Debug/net8.0/DevicePolling.Domain.deps.json
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/bin/Debug/net8.0/DevicePolling.Domain.dll
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/bin/Debug/net8.0/DevicePolling.Domain.pdb
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/obj/Debug/net8.0/DevicePolling.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/obj/Debug/net8.0/DevicePolling.Domain.AssemblyInfoInputs.cache
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/obj/Debug/net8.0/DevicePolling.Domain.AssemblyInfo.cs
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/obj/Debug/net8.0/DevicePolling.Domain.csproj.CoreCompileInputs.cache
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/obj/Debug/net8.0/DevicePolling.Domain.dll
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/obj/Debug/net8.0/refint/DevicePolling.Domain.dll
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/obj/Debug/net8.0/DevicePolling.Domain.pdb
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Domain/obj/Debug/net8.0/ref/DevicePolling.Domain.dll

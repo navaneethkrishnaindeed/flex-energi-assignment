@@ -1,0 +1,17 @@
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/bin/Debug/net8.0/DevicePolling.Infrastructure.deps.json
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/bin/Debug/net8.0/DevicePolling.Infrastructure.dll
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/bin/Debug/net8.0/DevicePolling.Infrastructure.pdb
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/bin/Debug/net8.0/DevicePolling.Application.dll
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/bin/Debug/net8.0/DevicePolling.Domain.dll
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/bin/Debug/net8.0/DevicePolling.Application.pdb
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/bin/Debug/net8.0/DevicePolling.Domain.pdb
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/obj/Debug/net8.0/DevicePolling.Infrastructure.csproj.AssemblyReference.cache
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/obj/Debug/net8.0/DevicePolling.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/obj/Debug/net8.0/DevicePolling.Infrastructure.AssemblyInfoInputs.cache
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/obj/Debug/net8.0/DevicePolling.Infrastructure.AssemblyInfo.cs
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/obj/Debug/net8.0/DevicePolling.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/obj/Debug/net8.0/DevicePo.AEA083EA.Up2Date
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/obj/Debug/net8.0/DevicePolling.Infrastructure.dll
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/obj/Debug/net8.0/refint/DevicePolling.Infrastructure.dll
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/obj/Debug/net8.0/DevicePolling.Infrastructure.pdb
+/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Infrastructure/obj/Debug/net8.0/ref/DevicePolling.Infrastructure.dll

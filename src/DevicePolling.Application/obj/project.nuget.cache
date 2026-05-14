@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "nCUl2LvnPM4=",
+  "success": true,
+  "projectFilePath": "/Users/unnisins/Desktop/Mycode/personal/2026/assignment/src/DevicePolling.Application/DevicePolling.Application.csproj",
+  "expectedPackageFiles": [
+    "/Users/unnisins/.nuget/packages/microsoft.extensions.dependencyinjection/8.0.1/microsoft.extensions.dependencyinjection.8.0.1.nupkg.sha512",
+    "/Users/unnisins/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.2/microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "/Users/unnisins/.nuget/packages/microsoft.netcore.app.ref/8.0.26/microsoft.netcore.app.ref.8.0.26.nupkg.sha512",
+    "/Users/unnisins/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.26/microsoft.aspnetcore.app.ref.8.0.26.nupkg.sha512"
+  ],
+  "logs": []
+}
